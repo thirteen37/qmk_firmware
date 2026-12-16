@@ -1,0 +1,9 @@
+#pragma once
+
+#define DAC_SAMPLE_MAX 65535U
+
+#define AUDIO_PIN A4
+#define AUDIO_PIN_ALT A5
+#define AUDIO_PIN_ALT_AS_NEGATIVE
+
+#define LAYER_STATE_32BIT

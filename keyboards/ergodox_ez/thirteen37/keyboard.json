@@ -1,0 +1,14 @@
+{
+    "keyboard_name": "ErgoDox (thirteen37)",
+    "usb": {
+        "pid": "0x4974"
+    },
+    "debounce": 50,
+    "features": {
+        "bootmagic": false,
+        "console": true,
+        "mousekey": true,
+        "extrakey": true,
+        "nkro": true
+    }
+}
